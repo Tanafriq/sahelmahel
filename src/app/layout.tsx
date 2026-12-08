@@ -73,6 +73,10 @@ export const metadata: Metadata = {
     apple: { url: "/apple-touch-icon.png", sizes: "180x180" },
     other: [{ rel: "manifest", url: "/site.webmanifest" }],
   },
+  // Vérification Bing Webmaster Tools (Bing alimente aussi Qwant, DuckDuckGo, Ecosia).
+  verification: {
+    other: { "msvalidate.01": "FA6C833226BBB2E7CD33F29AF13B92BF" },
+  },
   robots: {
     index: true,
     follow: true,
