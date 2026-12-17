@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     url: BASE_URL + "/ar",
     title: TITLE_AR,
     description: DESC_AR,
-    siteName: "ساهل ماهل — Sahel Mahel",
+    siteName: "Sahel Mahel",
     locale: "ar_DZ",
     alternateLocale: ["fr_FR"],
   },

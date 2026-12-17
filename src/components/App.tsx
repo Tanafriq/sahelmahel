@@ -540,7 +540,7 @@ export default function App({ defaultLang = "FR" }: { defaultLang?: string }) {
           </button>
         </div>
         <p className="footer-copy">
-          © {year} SahelMahel, {t.footerRights}. by{" "}
+          © {year} Sahel Mahel, {t.footerRights}. by{" "}
           <a href="mailto:slimanelami@proton.me" className="footer-sign">
             SL
           </a>
